@@ -1,5 +1,8 @@
 import requests
+import os
+from dotenv import load_dotenv
 
+GITHUB_KEY = os.getenv("GITHUB_KEY")
 
 def get_json(url, params=None, headers=None, timeout=5):
     try:
@@ -17,3 +20,7 @@ def get_json(url, params=None, headers=None, timeout=5):
     except requests.exceptions.RequestException as error:
         print(f"Something else went wrong: {type(error).__name__}")
     return None
+
+response = get_json("https://api.github.com/users/alve-johansson/repos", headers = Authorization: Bearer GITHUB_KEY)
+
+print(response)
