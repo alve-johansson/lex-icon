@@ -6,16 +6,15 @@ import models as m
 import booking_system as b
 import time
 
-print(" #######################\n",
+while True:
+    print(" #######################\n",
     "#     BOOKING MENU    #\n",
     "#######################\n",
     "PRESS 1. TO SEE AVAILABLE ROOM TYPES\n",
     "PRESS 2. TO SEE AVAILABLE ROOMS FOR DATES\n",
     "PRESS 3. TO BOOK A ROOM\n",
     "PRESS 4. TO CANCEL A BOOKING\n",
-    "PRESS 5. TO EXIT MENU\n")
-
-while True:
+    "PRESS 5. TO EXIT MENU\n\n")
     choice = input()
 
     if choice == "1":
